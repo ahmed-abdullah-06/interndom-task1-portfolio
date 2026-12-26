@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ahmed - BSCS Student Portfolio">
+  <title>Ahmed | Portfolio</title>
+
+  <!-- Google Fonts: Poppins for headings/UI, Open Sans for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for social/contact icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#home" class="logo">Ahmed<span>.</span></a>
+
+      <!-- CSS-only mobile menu toggle -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================== HOME / HERO ===================== -->
+    <section id="home" class="hero section">
+      <div class="container hero-content">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1>Ahmed</h1>
+        <p class="hero-tagline">BSCS Student | Aspiring Frontend Developer</p>
+        <p class="hero-description">
+          I enjoy building clean, responsive, and user-friendly web experiences.
+        </p>
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">A little introduction about who I am.</p>
+
+        <div class="about-grid">
+          <div class="about-image">
+            <!-- Replace images/profile.jpg with your own photo -->
+            <img src="images/profile.svg" alt="Portrait of Ahmed" width="400" height="400">
+          </div>
+
+          <div class="about-text">
+            <h3>BSCS Student &amp; Web Enthusiast</h3>
+            <p>
+              I'm Ahmed, a Bachelor of Science in Computer Science (BSCS) student with a
+              strong interest in frontend development. I love turning ideas into
+              well-structured, visually appealing websites using modern web technologies.
+            </p>
+            <p>
+              I'm continuously learning new tools and best practices to improve my skills,
+              write cleaner code, and create meaningful digital experiences. My goal is to
+              grow as a developer and contribute to impactful projects.
+            </p>
+            <a href="#contact" class="btn btn-outline">Get In Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-subtitle">Technologies and tools I'm learning and working with.</p>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-info">
+              <span class="skill-name"><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-label="HTML proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" style="--level: 90%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-info">
+              <span class="skill-name"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i> CSS</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-label="CSS proficiency" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" style="--level: 85%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-info">
+              <span class="skill-name"><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript</span>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-label="JavaScript proficiency" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" style="--level: 75%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-info">
+              <span class="skill-name"><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Git</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-label="Git proficiency" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" style="--level: 80%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-info">
+              <span class="skill-name"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</span>
+              <span class="skill-percent">70%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-label="Python proficiency" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" style="--level: 70%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-info">
+              <span class="skill-name"><i class="fa-brands fa-react" aria-hidden="true"></i> React</span>
+              <span class="skill-percent">65%</span>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-label="React proficiency" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill" style="--level: 65%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">A couple of projects I've worked on.</p>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image">
+              <!-- Replace images/project1.svg with your project screenshot -->
+              <img src="images/project1.svg" alt="Screenshot of Personal Portfolio Website project" width="600" height="400">
+            </div>
+            <div class="project-content">
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                A responsive one-page portfolio website built with semantic HTML and modern
+                CSS. It features smooth scrolling, a mobile-friendly navigation menu, and a
+                clean layout to showcase skills and projects.
+              </p>
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">Responsive</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <!-- Replace images/project2.svg with your project screenshot -->
+              <img src="images/project2.svg" alt="Screenshot of Student Task Manager project" width="600" height="400">
+            </div>
+            <div class="project-content">
+              <h3>Student Task Manager</h3>
+              <p>
+                A simple task management interface designed to help students organize
+                assignments and deadlines. The project focuses on clear UI design, readable
+                layouts, and an intuitive user experience.
+              </p>
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">UI Design</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-subtitle">Have a question or want to work together? Send me a message.</p>
+
+        <div class="contact-grid">
+          <form class="contact-form" action="#" method="post">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+
+          <div class="contact-info">
+            <h3>Let's Connect</h3>
+            <p>
+              I'm always open to learning opportunities, collaborations, and conversations
+              about web development. Feel free to reach out through the form or connect with
+              me on social media.
+            </p>
+
+            <div class="social-links" aria-label="Social media links">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              </a>
+              <a href="mailto:ahmed@example.com" aria-label="Send an email to Ahmed">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Ahmed. All rights reserved.</p>
+      <p>Built with HTML &amp; CSS.</p>
+    </div>
+  </footer>
+</body>
+</html>
